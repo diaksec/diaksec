@@ -1,16 +1,42 @@
-## Hi there 👋
+# DIAK
 
-<!--
-**diaksec/diaksec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Daniil Iakovlev
+Web Security | Offensive Security
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Cybersecurity student at RTU MIREA.
+
+Currently focused on web application security,
+penetration testing and vulnerability research.
+
+## Areas of interest
+
+- Web Application Security
+- Offensive Security
+- Vulnerability Research
+- Penetration Testing
+
+## Technical skills
+
+- Burp Suite
+- Kali Linux
+- Nmap
+- Wireshark
+- Python
+- Linux
+- Docker
+
+## Currently learning
+
+Hack The Box Academy
+Web Penetration Tester Job Role Path
+
+## Portfolio
+
+Security assessments, research and projects
+will be published here.
+
+## Contact
+
+Coming soon.
